@@ -1,0 +1,132 @@
+.form-header {
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 32px;
+}
+
+.form-titulo {
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-style: italic;
+  font-weight: 900;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.form-subtitulo {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* Inputs */
+.form-input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--text);
+  background: var(--bg-card);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-input:focus {
+  border-color: var(--border-dark);
+}
+
+.form-input.input-error {
+  border-color: #cc3322;
+}
+
+.form-input-emoji {
+  width: 64px;
+  text-align: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.form-input-tip {
+  margin-bottom: 8px;
+}
+
+.form-textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--text);
+  background: var(--bg-card);
+  outline: none;
+  resize: vertical;
+  transition: border-color 0.2s;
+  line-height: 1.6;
+}
+
+.form-textarea:focus {
+  border-color: var(--border-dark);
+}
+
+.form-textarea.input-error {
+  border-color: #cc3322;
+}
+
+.error-campo {
+  display: block;
+  font-size: 12px;
+  color: #cc3322;
+  margin-top: 4px;
+}
+
+/* Layouts */
+.form-fila {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.form-fila .seccion {
+  flex: 1;
+}
+
+.form-fila-doble {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* Actividades */
+.actividad-seccion {
+  margin-bottom: 32px;
+}
+
+.actividad-dia {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--text);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Botones del form */
+.form-botones {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@media (max-width: 500px) {
+  .form-fila {
+    flex-direction: column;
+  }
+
+  .form-input-emoji {
+    width: 100%;
+  }
+}

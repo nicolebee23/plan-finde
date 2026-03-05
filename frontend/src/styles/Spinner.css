@@ -1,0 +1,22 @@
+.spinner-wrap {
+  text-align: center;
+  padding: 80px 0;
+}
+
+.spinner-puntos {
+  font-size: 32px;
+  letter-spacing: 12px;
+  color: var(--accent);
+}
+
+.spinner-puntos span {
+  display: inline-block;
+  animation: pulso 1.4s ease-in-out infinite;
+}
+
+.spinner-texto {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-top: 20px;
+  font-style: italic;
+}

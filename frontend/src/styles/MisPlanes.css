@@ -1,0 +1,240 @@
+.mis-planes-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 28px;
+}
+
+.mis-planes-titulo {
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-style: italic;
+  font-weight: 900;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.mis-planes-subtitulo {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.btn-nuevo {
+  width: auto;
+  margin: 0;
+  padding: 10px 18px;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+/* Filtros */
+.mis-planes-filtros {
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.buscador {
+  width: 100%;
+  padding: 11px 16px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--text);
+  background: var(--bg-card);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.buscador:focus {
+  border-color: var(--border-dark);
+}
+
+.buscador::placeholder {
+  color: var(--text-muted);
+}
+
+.filtro-vibes {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.filtro-btn {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1.5px solid var(--border);
+  font-size: 12px;
+  font-weight: 500;
+  font-family: var(--font-body);
+  color: var(--text-mid);
+  background: var(--bg-card);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filtro-btn:hover {
+  border-color: var(--border-dark);
+  color: var(--text);
+}
+
+.filtro-btn.activo {
+  background: var(--bg-muted);
+  color: var(--text);
+  border-color: var(--border-dark);
+}
+
+/* Lista de planes */
+.planes-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--border);
+}
+
+.plan-item {
+  background: var(--bg-card);
+  padding: 18px 20px;
+  border-left: 3px solid var(--border-dark);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: background 0.15s;
+}
+
+.plan-item:hover {
+  background: var(--bg-muted);
+}
+
+.plan-item-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.plan-item-info {
+  flex: 1;
+}
+
+.plan-item-badge {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.plan-item-titulo {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 3px;
+}
+
+.plan-item-fecha {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: capitalize;
+}
+
+.plan-item-acciones {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.btn-sm-danger {
+  border-color: #ffccc7 !important;
+  color: #cc3322 !important;
+}
+
+.btn-sm-danger:hover {
+  background: #fff0ee !important;
+  border-color: #cc3322 !important;
+}
+
+.plan-item-preview {
+  font-size: 13px;
+  color: var(--text-muted);
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sep {
+  color: var(--border-dark);
+}
+
+/* Paginación */
+.paginacion {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.pag-btn {
+  padding: 8px 16px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--font-body);
+  color: var(--text-mid);
+  background: var(--bg-card);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pag-btn:hover:not(:disabled) {
+  border-color: var(--text);
+  color: var(--text);
+}
+
+.pag-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.pag-numeros {
+  display: flex;
+  gap: 4px;
+}
+
+.pag-num {
+  width: 36px;
+  height: 36px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--font-body);
+  color: var(--text-mid);
+  background: var(--bg-card);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pag-num:hover {
+  border-color: var(--text);
+  color: var(--text);
+}
+
+.pag-num.activo {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
+}
